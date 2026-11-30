@@ -45,9 +45,7 @@ Dim Shared nbrStrikes, noLUFound, normalFinish
 '$Include: 'SOURCE.bi'
 '$Include: 'Consts.bi'
 
-
 On Error GoTo Errhandler
-
 
 '----------------------------------------
 '          READ IN ALL DATA
@@ -1538,7 +1536,6 @@ Sub LOADER
         umpSZadj(I1) = 0
         umpRunAdj(I1) = 0
     Next
-
 
     'Try to load any umpires we can and
     'populate ratings from them
@@ -3365,7 +3362,6 @@ Sub ComputerLineups (validBatters, luTeamIdx, noLineups, reselect)
                 End If
             Loop
 
-
             If lineupDone% <> 1 Then
 
                 Locate 25, 1: Print "CANNOT MAKE A LINEUP!!...";
@@ -4433,7 +4429,6 @@ Sub SOURCE ()
 
     End If
 
-
     LNextBatter0:
     'Print #11, "DEBUG: Processing LNextBatter0"
     sacHit = 0
@@ -4701,7 +4696,6 @@ Sub SOURCE ()
         D2 = Val(I$)
 
     Loop Until D2 >= 1 And D2 <= 9
-
 
     LManageDefense:
     'Print #11, "DEBUG: Processing LManageDefense"
@@ -5038,7 +5032,6 @@ Sub SOURCE ()
 
     End Select
 
-
     LHitAndRun:
     'Print #11, "DEBUG: Processing LHitAndRun"
     If baseRunners = 4 Then
@@ -5130,7 +5123,6 @@ Sub SOURCE ()
 
     GoTo LWeirdPlay
 
-
     '--- end of a new sub
 
     '================================================================================
@@ -5200,7 +5192,6 @@ Sub SOURCE ()
         Call RAREPLAYS(INFPOS%, currFielder, errorOnPlay%, H6%, injPlayer, baseRunners)
 
     End If
-
 
     If injPlayer = 1 Then
 
@@ -7593,7 +7584,6 @@ Sub SOURCE ()
     '-- should have directed the code somewhere else
     '-- in essence, this is kind of the end of this code
 
-
     '--------------------
 
     ' *** STEALING BASES ***
@@ -7770,7 +7760,6 @@ Sub SOURCE ()
         GoTo LNextBatter1
 
     End If
-
 
     'RUNNER HAS A CHANCE TO STEAL
 
@@ -8041,7 +8030,6 @@ Sub SOURCE ()
 
     End If
 
-
     '-----------------------------------
     '-----      PERSONNEL MENU     -----
     '-----------------------------------
@@ -8256,7 +8244,6 @@ Sub SOURCE ()
                                     batterSlot = Val(I$)
 
                                 Loop Until batterSlot >= 1 And batterSlot <= 9
-
 
                                 Do
 
@@ -8515,7 +8502,6 @@ Sub SOURCE ()
 
     Loop Until validChoice = 1
 
-
     Do
 
         Color 11
@@ -8674,7 +8660,6 @@ Sub SOURCE ()
     Call EndOfGame
 
     Exit Sub
-
 
     '----------------------------------------
     '           END OF GAME!!!
@@ -8836,7 +8821,6 @@ Sub SOURCE ()
             I7! = CInt((pitchRating(P, currPitcher(P), SS_P_H_H) / pitchRating(P, currPitcher(P), SS_P_H_AB) * 1000))
         End If
     End If
-
 
     'Print #11, "DEBUG: Processing DEFENSE"
     D2 = DEF_PITCH
@@ -9132,7 +9116,6 @@ Sub SOURCE ()
 
     End If
 
-
     'Only pinch hit for position in innings 6+
     If INNING% >= 6 Then
 
@@ -9180,8 +9163,6 @@ Sub SOURCE ()
 
     'Pinch hit considered; now look for pinch runner
     GoTo LPinchRunner
-
-
 
     LPhForPosPlayer:
     'Print #11, "DEBUG: Processing LPhForPosPlayer"
@@ -9532,7 +9513,6 @@ Sub SOURCE ()
 
     End Select
 
-
     'Decide whether it's safe to Hit/Run
     '  At this point, the PC has:
     '   1) Checked if a bunt makes sense
@@ -9564,7 +9544,6 @@ Sub SOURCE ()
         offChoice = OFF_BUNT
         GoTo LBunt
     End If
-
 
 End Sub
 
@@ -16177,7 +16156,6 @@ Sub ColorChange ()
         End If
     End If
 
-
 End Sub
 
 
@@ -17014,7 +16992,6 @@ Sub Hit_Homerun (wasError, currFielder, I3, INFPOS%, S2%, P2)
         pbpString$ = "HOME RUN!!"
 
     End If
-
 
     LHomeRun2:
     Call PBP(pbpString$)
@@ -18349,6 +18326,7 @@ Sub FOULBALL ()
     Else
         Locate 2, 58: Print nbrStrikes
     End If
+
 End Sub
 
 
@@ -19077,7 +19055,6 @@ Sub PlayerEjections (baseRunners)
             End Select
 
     End Select
-
 
 End Sub
 
@@ -20195,7 +20172,6 @@ Sub CheckRecords ()
         Next I1
 
     Next I
-
 
     For I = 0 To 1
 
