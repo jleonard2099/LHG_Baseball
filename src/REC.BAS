@@ -167,7 +167,10 @@ Sub UpdateRecords (leagueFile$, userOpt)
         'Input "ENTER SEASON YEAR (1991,1992)"; seasonYear
 
         Do
-            Locate 2
+			centerRow = LAST_ROW / 2
+			centerCol = (LAST_COL - 44) / 2
+			Locate centerRow, centerCol
+			Color 3
             Input "WOULD YOU LIKE TO POST SEASON RECORDS? (Y/N)"; finalUpdate$
         Loop Until UCase$(finalUpdate$) = "Y" Or UCase$(finalUpdate$) = "N"
 

@@ -90,6 +90,10 @@ Sub CompileLeague ()
         Do
             Color 15, 0
             Cls
+			centerRow = LAST_ROW / 2
+			centerCol = (LAST_COL - 44) / 2
+			Locate centerRow, centerCol
+			Color 3
             Print "WOULD YOU LIKE TO POST SEASON RECORDS? (Y/N)";
             I$ = GetKeyPress$
             finalUpdate$ = UCase$(I$)
