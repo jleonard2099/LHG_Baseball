@@ -336,7 +336,7 @@ Sub NewSchedule (scheduleFile$)
                     scheduleYN$(targetGame%, X) = scheduleYN$(targetGame% - 1, X)
                 Next
 
-                DT$ = "03-18-25"
+                DT$ = "03-25-26"
                 TM$ = "03:00P"
                 Call NewGame(V$, H$, YN$, DT$, TM$, NTMS, targetGame%)
 
