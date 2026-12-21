@@ -9570,7 +9570,7 @@ Sub INFO ()
     Locate LAST_ROW, 1
     Print Tab(80); " ";
     Locate , 1
-    Print "    LANCE HAFFNER / JASON LEONARD  1986-2025"; Tab(70); Left$(Time$, 5);
+    Print "    LANCE HAFFNER / JASON LEONARD  1986-2026"; Tab(70); Left$(Time$, 5);
     Locate 3, 1
     Color , 0
 
